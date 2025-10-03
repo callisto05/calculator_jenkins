@@ -24,5 +24,6 @@ public class Calculator {
         System.out.println(cal.sub(3,2));
         System.out.println(cal.multiply(2,3));
         System.out.println(cal.div(10, 5));
+        System.out.println("Made changes!");
     }
 }
